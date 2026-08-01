@@ -1,4 +1,4 @@
-# Querion ⚡ — AI PostgreSQL Query Optimizer Workspace
+# Querion — AI PostgreSQL Query Optimizer Workspace
 
 Querion is a production-grade query optimization workspace for PostgreSQL database administrators and backend engineers. It validates query plans safely within sandbox transactions, streams performance diagnostics via Server-Sent Events (SSE), suggests optimized query rewrites using Google Gemini, validates index recommendations using PostgreSQL's `hypopg` extension, and tracks historical regression runs with interactive charts.
 
@@ -75,8 +75,3 @@ NEXT_PUBLIC_API_URL=http://localhost:8000 # FastAPI backend server url
    npm run dev
    ```
 3. Open [http://localhost:3000](http://localhost:3000) in your browser.
-
----
-
-## 📄 License
-Licensed under the MIT License.
