@@ -8,7 +8,7 @@ Querion is a production-grade query optimization workspace for PostgreSQL databa
  
 * **Interactive Application Shell**: Modern workspace layout equipped with a global Command Palette (`⌘K`) for navigating views, switching DB connections, and executing tasks.
 * **Safe Sandbox Analysis**: Leverages `sqlglot` to block mutating commands (DDL/DML) and wraps optimization queries in read-only transaction blocks (`SET TRANSACTION READ ONLY`) with a `5000ms` execution timeout.
-* **Asynchronous SSE Streaming**: Offloads long-running `EXPLAIN ANALYZE` operations to background worker queues and streams pipeline progress updates in real-time.
+* **Asynchronous SSE Streaming**: Offloads long-running `EXPLAIN ANALYZE` operations to background worker queues and streams pipeline progress updates in real-time. 
 * **Multi-Tab Optimization Console**:
   * **Plan Tree**: Toggle between visual D3.js interactive graphs and a side-by-side collapsible tree node comparison (Before vs. After).
   * **AI Insights**: Automatically identifies query execution bottlenecks and flags severity ratings (Low, Medium, High).
